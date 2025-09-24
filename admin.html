@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">Admin Dashboard</h2>
+    
+    <h4>Registered Donors</h4>
+    <table class="table table-striped table-bordered">
+      <thead class="table-dark">
+        <tr>
+          <th>Name</th>
+          <th>Blood Group</th>
+          <th>Age</th>
+          <th>Contact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>sam</td><td>A+</td><td>25</td><td>9876543210</td></tr>
+        <tr><td>deep</td><td>O-</td><td>22</td><td>9123456789</td></tr>
+      </tbody>
+    </table>
+
+    <h4 class="mt-5">Blood Requests</h4>
+    <table class="table table-hover table-bordered">
+      <thead class="table-danger">
+        <tr>
+          <th>Name</th>
+          <th>Blood Group</th>
+          <th>Hospital</th>
+          <th>Contact</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>pranu</td><td>B+</td><td>City Hospital</td><td>9876512340</td><td><span class="badge bg-warning">Pending</span></td></tr>
+        <tr><td>krish</td><td>AB-</td><td>Apollo</td><td>9123467890</td><td><span class="badge bg-success">Approved</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
